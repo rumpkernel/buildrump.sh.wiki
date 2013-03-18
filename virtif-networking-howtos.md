@@ -4,11 +4,9 @@ This page documents the host commands necessary to access the host's networking 
 
 This was tested on [Void Linux](http://voidlinux.eu).  Details may vary on your distribution.
 
+* `ip tuntap add tun0 mode tap`
 * `brctl addbr br0`
-* `brctl addif br0 eth0`
-* `brctl addif br0 tun0` # do this only when the rump kernel is running
-
-Maybe someone knows how to create a permanent `tun` interface instance on Linux, so that the last step doesn't have to wait until the rump kernel is running?
+* `brctl addif br0 eth0 tun0`
 
 ## DragonFly BSD
 
