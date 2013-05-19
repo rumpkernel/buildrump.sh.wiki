@@ -2,11 +2,18 @@ This page documents the host commands necessary to access the host's networking 
 
 ## Linux
 
-This was tested on [Void Linux](http://voidlinux.eu).  Details may vary on your distribution.
+This was tested on [Void Linux](http://voidlinux.eu).  Details may vary on your distribution.  Note that unlike on BSD systems, this will affect the host's IP stack too, since traffic will now be routed through the bridge interface instead of `eth0`.  Exercise caution if you want to execute these commands remotely.
 
+* `dhcpcd -k`
+* `ip addr flush eth0`
 * `ip tuntap add tun0 mode tap`
 * `brctl addbr br0`
 * `brctl addif br0 eth0 tun0`
+* `dhcpcd -n`
+
+If you now run `ip addr show`, you should now see your host's IP address on `br0` instead of `eth0`.
+
+In case anyone knows how to make bridging the tap interface in Linux more like how it works on a BSD system (i.e. host IP stack is _not_ affected), please let me know!
 
 ## DragonFly BSD
 
