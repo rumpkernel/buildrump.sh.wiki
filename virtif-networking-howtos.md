@@ -13,6 +13,14 @@ This was tested on [Void Linux](http://voidlinux.eu).  Details may vary on your 
 
 If you now run `ip addr show`, you should now see your host's IP address on `br0` instead of `eth0`.
 
+### Troubleshooting on Linux:
+
+Your kernel might have ethernet filtering (ebtables, bridge-nf, arptables) enabled, and traffic gets filtered. The easiest way to disable this is to go to /proc/sys/net/bridge. Check if the bridge-nf-* entries in there are set to 1; in that case, set them to zero and try again.
+
+1. cd /proc/sys/net/bridge
+2. for f in bridge-nf-*; do echo 0 > $f; done
+
+
 In case anyone knows how to make bridging the tap interface in Linux more like how it works on a BSD system (i.e. host IP stack is _not_ affected), please let me know!
 
 ## DragonFly BSD
