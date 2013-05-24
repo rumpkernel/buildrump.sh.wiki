@@ -6,3 +6,5 @@ My short term TODO list for this project:
 nice-to-have:
 
 * a tool to help maintain a list of which host was tested when
+
+* a user-friendly "getting started" tutorial page for other OSes, similar to the one for [NetBSD] (http://www.netbsd.org/docs/rump/sptut.html).
