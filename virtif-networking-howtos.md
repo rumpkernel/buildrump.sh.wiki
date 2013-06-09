@@ -22,6 +22,7 @@ The following instructions were tested on Ubuntu 12.04
 * `brctl addbr br0`
 * `brctl addif br0 eth0 tun0`
 * `ifconfig eth0 0.0.0.0`
+* `ifconfig br0 up`
 * `dhclient br0`
 
 ### Troubleshooting on Linux
