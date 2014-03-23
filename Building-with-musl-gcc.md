@@ -11,4 +11,4 @@ NM=nm
 OBJCOPY=objcopy
 ```
 
-Then run buildrump.sh with at least `-V MKZFS=no` (long story short: ZFS is integrated into the NetBSD kernel using -isystem, and that messes up things with musl-gcc).  That's it.  Note that virtif will not be built unless your musl environment offers the Linux kernel headers.
+Then run buildrump.sh.  That's it.  Note that virtif will not be built unless your musl environment offers the Linux kernel headers.
