@@ -1,1 +1,1 @@
-page moved to [Howto: Building for Linux with musl libc](https://github.com/rumpkernel/wiki/wiki/Howto%3A-Building-for-Linux-with-musl-libc)
+page moved to [Howto: Building for Linux with musl libc](http://wiki.rumpkernel.org/Howto%3A-Building-for-Linux-with-musl-libc)
